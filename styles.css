@@ -20,6 +20,8 @@ body {
 }
 
 #btnNext{
+    display: flex;
+    flex-direction: column;
     position: relative;
     right: 0;
 }
